@@ -1,0 +1,21 @@
+tasks:
+  server/build:
+    env:
+      CGO_ENABLED: 0
+    cmd:
+      - go build -o ./bin/mouseless ./cmd/server
+
+  dev:
+    interactive: true
+    cmd:
+      - |+
+        # MUST be run outside of nixy shell
+        [ -n "$NIXY_SHELL" ] && echo "`run dev` must be run outside of nixy shell" && exit 1
+        sudo ./bin/mouseless
+
+  client/build:
+    env:
+      CGO_ENABLED: 0
+    cmd:
+      - go build -o ./bin/mouseless-client ./cmd/client
+

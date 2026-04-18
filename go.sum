@@ -1,0 +1,12 @@
+github.com/holoplot/go-evdev v0.0.0-20250804134636-ab1d56a1fe83 h1:B+A58zGFuDrvEZpPN+yS6swJA0nzqgZvDzgl/OPyefU=
+github.com/holoplot/go-evdev v0.0.0-20250804134636-ab1d56a1fe83/go.mod h1:iHAf8OIncO2gcQ8XOjS7CMJ2aPbX2Bs0wl5pZyanEqk=
+github.com/nxtcoder17/fastlog v0.0.0-20260406134308-968c342b135c h1:XLQqEGb1DzgJLDHUHyVS3HSNdTsZtdTLBXHjLqOrBiI=
+github.com/nxtcoder17/fastlog v0.0.0-20260406134308-968c342b135c/go.mod h1:x6o+8WEHRGaWu9XEhSdTrjmDjKhVnKNXd/XZ56bNN/o=
+github.com/nxtcoder17/fastlog v0.0.0-20260417043620-f81b0b56ad8b h1:dC8I0fJItwmap69Kqous56HPIalD54Nm6YEvn5vucuo=
+github.com/nxtcoder17/fastlog v0.0.0-20260417043620-f81b0b56ad8b/go.mod h1:x6o+8WEHRGaWu9XEhSdTrjmDjKhVnKNXd/XZ56bNN/o=
+github.com/nxtcoder17/fastlog v0.0.0-20260417043916-b19467bc4e99 h1:g7OUjdVouLBI9jgKIJmB1lsIbl7PQ2q05rKetkEl33c=
+github.com/nxtcoder17/fastlog v0.0.0-20260417043916-b19467bc4e99/go.mod h1:x6o+8WEHRGaWu9XEhSdTrjmDjKhVnKNXd/XZ56bNN/o=
+github.com/nxtcoder17/go.errors v0.0.0-20251116060059-d31bd582d4c8 h1:C1vUEvYbbpofqK4xnbEU1htxZl66myq6ZJfHpcdA/GQ=
+github.com/nxtcoder17/go.errors v0.0.0-20251116060059-d31bd582d4c8/go.mod h1:9gp0I4JikKZGKflgPqqXCPZlIznVzlPWmnv+CWIrdxE=
+github.com/nxtcoder17/ivy v0.0.0-20260115215137-1f6104b9ba43 h1:xZL+/btX9vxpWTkaWLumJ6yJwm6X58An5w4CcQjZtws=
+github.com/nxtcoder17/ivy v0.0.0-20260115215137-1f6104b9ba43/go.mod h1:JLP+9W8NkN2qxIiolJRTMDFFjFOcI2CMqAlC1Dqp2LI=
